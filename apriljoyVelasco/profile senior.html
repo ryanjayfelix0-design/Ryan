@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div.gallery {
+  margin: 5px;
+  border: 1px solid #ccc;
+  float: left;
+  width: 220px;
+    }
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 200px;
+  height: 300px;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+li {
+    float: left;
+}
+ul li{
+    list-style: none;
+
+}
+
+li a {
+    display: inline-block;
+    color: rgb(240, 240, 247);
+    text-align: center;
+    padding: 13px;
+    text-decoration: none;
+}
+
+ul li ul.dropdown li {
+    display:block;
+}
+ul li ul.dropdown {
+    width: 80%;
+    background: none;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+ul li a:hover {
+    background:1126C66;
+}
+ul li:hover ul.dropdown{
+    display:block;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0%;
+}
+/* Style the top navigation bar */
+.topnav {
+  overflow: hidden;
+  background-color:brown;
+  width: 180px;
+}
+
+/* Style the topnav links */
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+  background-color:#ddd;
+  color:black;
+}
+.button {
+  background-color: #535a58; /* Green */
+  border: none;
+  color: gray;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+}
+a:hover {
+  background-color: rgb(54, 212, 54);
+}
+
+</style>
+<body>
+  <div>
+       
+    <ul>
+      <div class="topnav"></div>
+      <li><b><a href= "" target="_blank"class="topnav" class="button">HOME</a></b></li>
+        <li><b><a href="event.html"class="topnav" class="button"> EVENTS</a></b></li>
+                <li><b><a href="Gallery.html" class="topnav">GALLERY </a></b></li>
+                <li><b><a href="contact.html" class="topnav">CONTACT US</a></b></li>
+     
+    <ul>   
+  <li>
+               <B> <a href="#" class="topnav">SCHOOL PROFILE </a></B>
+               <ul class="dropdown">
+              <b><a href="new profile>.html">Junior high school</a></b>
+              <br>
+               <b><a href="profile senior.html">Senior high school </a></b>
+               <br>
+               <b><a href="profile none.html">Non Teaching Personel</a></b>    
+               </ul>
+  </li>
+              <ul>
+                  <li>
+                   <b><a href="#" class="topnav">ABOUT US</b></a>
+                       <ul class="dropdown">
+                     <b><a href="history.html">History</a></b>
+                      <br>
+                         <b><a href="vision.html">Vission </a></b>
+                          <br>
+                        <b><a href="page2.html">Mission</a></b>
+                          <br>
+                      <b><a href="obj.html">Objectives</a></b>
+                       </ul>
+                          </li> 
+                          
+    <div class="gallery">
+        <a target="_blank" href= "FB_IMG_17335279586547372.jpg">
+          <img src="FB_IMG_17335279586547372.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc"> LUIS R.MARBERT,(Teacher III)</div>
+      </div>
+      <div class="gallery">
+        <a target="_blank" href= "FB_IMG_17335279696154371.jpg">
+          <img src="FB_IMG_17335279696154371.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc">PAGUYO FLORIE MAE,(Head Teacher I)</div>
+      </div>
+      <div class="gallery">
+        <a target="_blank" href= "FB_IMG_17335279799467614.jpg">
+          <img src="FB_IMG_17335279799467614.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc">COSTALES NOEL,(Teacher III)</div>
+      </div>
+      <div class="gallery">
+        <a target="_blank" href= "FB_IMG_17335279877774716.jpg">
+          <img src="FB_IMG_17335279877774716.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc">LUCAS R.ROVELYN,(Teacher II)</div>
+      </div>
+      <div class="gallery">
+        <a target="_blank" href= "FB_IMG_17335280009671817.jpg">
+          <img src="FB_IMG_17335280009671817.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc">PULA S. DASTINE,(Teacher II)</div>
+      </div>
+      <div class="gallery">
+        <a target="_blank" href= "FB_IMG_17335280085884663.jpg">
+          <img src="FB_IMG_17335280085884663.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc">WITAWIT ZENY DOZER,(Teacher IV)</div>
+      </div>
+      <div class="gallery">
+        <a target="_blank" href= "FB_IMG_17335280344363989.jpg">
+          <img src="FB_IMG_17335280344363989.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc">BACCAY T.MARICEL,(Teacher III)</div>
+      </div>
+</body>
+</html>

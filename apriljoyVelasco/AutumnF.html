@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seasonal Fruits</title>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-image: url("fruits.jpg");
+        background-size: cover;
+        background-position: center;
+        margin: 0;
+    }
+
+    /* Navbar */
+    nav {
+        background-color: rgba(153, 7, 7, 0.7);
+        padding: 10px 0;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav li {
+        position: relative;
+        margin: 0 10px;
+    }
+
+    nav li a {
+        display: block;
+        padding: 10px 20px;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav li a:hover {
+        background-color: #126C66;
+    }
+
+    nav li ul.dropdown {
+    display: none;
+    position: absolute;
+    background-color: rgba(92, 13, 13, 0.8);
+    top: 38px;
+    left: 0;
+    min-width: 180px;
+    border-radius: 5px;
+    z-index: 10;
+  }
+
+  nav li:hover ul.dropdown {
+    display: block;
+  }
+
+  nav li ul.dropdown li {
+    margin: 0;
+  } nav li ul.dropdown {
+    display: none;
+    position: absolute;
+    background-color: rgba(160, 7, 7, 0.8);
+    top: 38px;
+    left: 0;
+    min-width: 180px;
+    border-radius: 5px;
+    z-index: 10;
+  }
+
+  nav li:hover ul.dropdown {
+    display: block;
+  }
+
+  nav li ul.dropdown li {
+    margin: 0;
+  }
+    /* Container for gallery */
+    .container {
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .gallery {
+        background-color: rgba(255,255,255,0.2);
+        border-radius: 10px;
+        overflow: hidden;
+        text-align: center;
+        width: 200px;
+        transition: 0.3s;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    .gallery:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    }
+
+    .gallery img {
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .description {
+        color: white;
+        font-weight: bold;
+        padding: 5px 0;
+    }
+
+    .price {
+        color: #FFD700;
+        font-weight: bold;
+        padding-bottom: 10px;
+    }
+
+    @media(max-width: 800px) {
+        nav ul {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav li ul.dropdown {
+            width: 90%;
+        }
+
+        .container {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html">HOME</a>
+            </li>
+            <li>
+                <a href="FarmT (1).html">Farm Tours</a>
+            </li>
+            <li>
+                <a href="#">Seasonal Fruits ▾</a>
+                <ul class="dropdown">
+                    <li><a href="winterfruits.html">Winter Fruits</a></li>
+                    <li><a href="SpringF.html">Spring Fruits</a></li>
+                    <li><a href="SummerF.html">Summer Fruits</a></li>
+                    <li><a href="AutumnF.html">Autumn Fruits</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">The Events ▾</a>
+                <ul class="dropdown">
+                    <li><a href="Theevents.html">Contact Us</a></li>
+                    <li><a href="vision&mission.html">Vision & Mission</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="EDUC.html">Register Orders</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Gallery Container -->
+    <div class="container">
+        <div class="gallery">
+            <a target="_blank" >
+                <img src="apples.jpeg" alt="Apples">
+                <div class="description">Apples</div>
+                <div class="price">₱150 / kg</div>
+            </a>
+        </div>
+
+        <div class="gallery">
+            <a target="_blank">
+                <img src="pears.jpeg" alt="Pears">
+                <div class="description">Pears</div>
+                <div class="price">₱120 / kg</div>
+            </a>
+        </div>
+
+        <div class="gallery">
+            <a target="_blank">
+                <img src="QUINCE.jpeg" alt="Quince">
+                <div class="description">Quince</div>
+                <div class="price">₱200 / kg</div>
+            </a>
+        </div>
+
+        <div class="gallery">
+            <a target="_blank">
+                <img src="PERSI.jpeg" alt="Persimmons">
+                <div class="description">Persimmons</div>
+                <div class="price">₱180 / kg</div>
+            </a>
+        </div>
+
+        <div class="gallery">
+            <a target="_blank">
+                <img src="cranberries.jpeg" alt="Cranberries">
+                <div class="description">Cranberries</div>
+                <div class="price">₱220 / kg</div>
+            </a>
+        </div>
+
+        <div class="gallery">
+            <a target="_blank">
+                <img src="grape.jpeg" alt="Grapes">
+                <div class="description">Grapes</div>
+                <div class="price">₱150 / kg</div>
+            </a>
+        </div>
+
+        <div class="gallery">
+            <a target="_blank">
+                <img src="pomegranates.jpeg" alt="Pomegranates">
+                <div class="description">Pomegranates</div>
+                <div class="price">₱250 / kg</div>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farm Order Cart</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('grass.jpeg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centered Navigation Bar */
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: brown;
+    display: flex;
+    justify-content: center; /* centers the menu */
+    flex-wrap: wrap;
+}
+
+ul li {
+    position: relative;
+    margin: 0 10px; /* spacing between items */
+}
+
+ul li a {
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+ul li a:hover {
+    background-color: #741010;
+}
+
+/* Dropdown menu */
+ul li ul.dropdown {
+    display: none;
+    position: absolute;
+    top: 48px;
+    left: 0;
+    background-color: brown;
+    min-width: 180px;
+    z-index: 999;
+    padding: 0;
+    border-radius: 5px;
+}
+
+ul li:hover ul.dropdown {
+    display: block;
+}
+
+ul li ul.dropdown li {
+    float: none;
+    margin: 0;
+}
+
+ul li ul.dropdown li a {
+    padding: 10px 15px;
+}
+
+/* Order Section */
+.order-section {
+    max-width: 600px;
+    margin: 50px auto;
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.order-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button, input[type="submit"] {
+    background-color: #126C66;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    width: 100%;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #0e5050;
+}
+
+/* Cart Table */
+#cart {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#cart th, #cart td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+#cart th {
+    background-color: #126C66;
+    color: white;
+}
+</style>
+</head>
+<body>
+
+<!-- Centered Navigation -->
+<ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="FarmT (1).html">Farm Tours</a></li>
+    <li>
+        <a href="#">Seasonal Fruits</a>
+        <ul class="dropdown">
+            <li><a href="winterfruits.html">Winter Fruits</a></li>
+            <li><a href="SpringF.html">Spring Fruits</a></li>
+            <li><a href="SummerF.html">Summer Fruits</a></li>
+            <li><a href="AutumnF.html">Autumn Fruits</a></li>
+        </ul>
+    </li>
+    <li>
+        <a href="#"><em>The Events</em></a>
+        <ul class="dropdown">
+            <li><a href="Theevents.html">Contact Us</a></li>
+            <li><a href="vision.html">Vision & Mission</a></li>
+        </ul>
+    </li>
+    <li><a href="EDUC.html">Register Orders</a></li>
+</ul>
+
+<!-- Order Section -->
+<div class="order-section">
+    <h2>Order Fruits</h2>
+    <label for="fruit">Select Fruit</label>
+    <select id="fruit">
+        <option value="">--Choose a fruit--</option>
+        <option value="Mango" data-price="50">Mango - ₱50/kg</option>
+        <option value="Banana" data-price="30">Banana - ₱30/kg</option>
+        <option value="Papaya" data-price="40">Papaya - ₱40/kg</option>
+        <option value="Pineapple" data-price="60">Pineapple - ₱60/kg</option>
+<option value="orange" data-price="50">orange - ₱150/kg</option>
+<option value="Lemon" data-price="50">Lemon - ₱120/kg</option>
+<option value="LIMES" data-price="50">LIMES - ₱100/kg</option>
+<option value="Strawberry" data-price="50"> Strawberry- ₱250/kg</option>
+<option value="Grapefruits" data-price="50">Grapefruits - ₱180/kg</option>
+<option value="Apples" data-price="50">Apples - ₱200/kg</option>
+<option value="Pears" data-price="50">Pears - ₱220/kg</option>
+<option value="Pomegranates" data-price="50">Pomegranates - ₱30/kg</option>
+<option value="Cranberries" data-price="50">Cranberries - ₱350/kg</option>
+<option value="santol" data-price="50">santol - ₱200/kg</option>
+
+
+
+
+
+
+    </select>
+
+    <label for="quantity">Quantity (kg)</label>
+    <input type="number" id="quantity" min="1" placeholder="Enter quantity">
+
+    <button type="button" onclick="addToCart()">Add to Cart</button>
+
+    <table id="cart">
+        <thead>
+            <tr>
+                <th>Fruit</th>
+                <th>Quantity (kg)</th>
+                <th>Price (₱)</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+        <tfoot>
+            <tr>
+                <th colspan="2">Total</th>
+                <th id="totalPrice">₱0</th>
+                <th></th>
+            </tr>
+        </tfoot>
+    </table>
+
+    <form style="margin-top:20px;">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="phone">Contact Number</label>
+        <input type="tel" id="phone" placeholder="Enter your contact number" required>
+
+        <label for="address">Delivery Address</label>
+        <textarea id="address" rows="4" placeholder="Enter your full delivery address"></textarea>
+
+        <a href="vision.html"> Place Order>
+    </form>
+</div>
+
+<script>
+let cart = [];
+function addToCart() {
+    const fruitSelect = document.getElementById('fruit');
+    const fruit = fruitSelect.value;
+    const price = parseInt(fruitSelect.selectedOptions[0].dataset.price);
+    const quantity = parseInt(document.getElementById('quantity').value);
+
+    if(!fruit || !quantity || quantity <= 0) {
+        alert('Please select a fruit and enter a valid quantity');
+        return;
+    }
+
+    cart.push({fruit, quantity, price: price * quantity});
+    renderCart();
+}
+
+function renderCart() {
+    const tbody = document.querySelector('#cart tbody');
+    tbody.innerHTML = '';
+    let total = 0;
+    cart.forEach((item, index) => {
+        total += item.price;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+            <td>${item.fruit}</td>
+            <td>${item.quantity}</td>
+            <td>₱${item.price}</td>
+            <td><button onclick="removeItem(${index})" style="padding:5px;background:red;color:white;border:none;border-radius:3px;">Remove</button></td>
+        `;
+        tbody.appendChild(tr);
+    });
+    document.getElementById('totalPrice').textContent = `₱${total}`;
+}
+
+function removeItem(index) {
+    cart.splice(index, 1);
+    renderCart();
+}
+</script>
+
+</body>
+</html>
